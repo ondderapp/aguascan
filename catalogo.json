@@ -1,5 +1,5 @@
 {
-  "version": 2026122701,
+  "version": 2026122801,
   "aguas": [
     {
       "ean": "8437003318009",
@@ -20,7 +20,9 @@
       "origen": "catálogo",
       "ejemplo": false,
       "tipo": "mineral_natural",
-      "fuentes": {}
+      "fuentes": {},
+      "laboratorio": "Oliver Rodés",
+      "anio_analisis": 2023
     },
     {
       "ean": "8437019482138",
@@ -41,7 +43,9 @@
       "origen": "catálogo",
       "ejemplo": false,
       "tipo": "mineral_natural",
-      "fuentes": {}
+      "fuentes": {},
+      "laboratorio": "CNTA",
+      "anio_analisis": 2024
     },
     {
       "ean": "8437002460075",
@@ -62,7 +66,9 @@
       "origen": "catálogo",
       "ejemplo": false,
       "tipo": "mineral_natural",
-      "fuentes": {}
+      "fuentes": {},
+      "laboratorio": "CNTA",
+      "anio_analisis": 2024
     },
     {
       "ean": "8437002460082",
@@ -83,7 +89,9 @@
       "origen": "catálogo",
       "ejemplo": false,
       "tipo": "mineral_natural",
-      "fuentes": {}
+      "fuentes": {},
+      "laboratorio": "CNTA",
+      "anio_analisis": 2024
     },
     {
       "ean": "3700123300014",
@@ -104,7 +112,9 @@
       "origen": "catálogo",
       "ejemplo": false,
       "tipo": "mineral_natural",
-      "fuentes": {}
+      "fuentes": {},
+      "laboratorio": "",
+      "anio_analisis": null
     },
     {
       "ean": "8410128000400",
@@ -125,7 +135,9 @@
       "origen": "catálogo",
       "ejemplo": false,
       "tipo": "mineral_natural",
-      "fuentes": {}
+      "fuentes": {},
+      "laboratorio": "",
+      "anio_analisis": null
     },
     {
       "ean": "8429359003470",
@@ -146,7 +158,9 @@
       "origen": "catálogo",
       "ejemplo": false,
       "tipo": "mineral_natural",
-      "fuentes": {}
+      "fuentes": {},
+      "laboratorio": "Oliver Rodés",
+      "anio_analisis": 2020
     },
     {
       "ean": "8429359003500",
@@ -167,7 +181,9 @@
       "origen": "catálogo",
       "ejemplo": false,
       "tipo": "mineral_natural",
-      "fuentes": {}
+      "fuentes": {},
+      "laboratorio": "Oliver Rodés",
+      "anio_analisis": 2020
     },
     {
       "ean": "8410055150018",
@@ -191,7 +207,9 @@
       "fuentes": {
         "sulfatos": "ficha técnica de Danone, análisis CNTA-2018. Es anterior al análisis de la etiqueta y puede variar algo.",
         "cloruros": "ficha técnica de Danone, análisis CNTA-2018. Es anterior al análisis de la etiqueta y puede variar algo."
-      }
+      },
+      "laboratorio": "",
+      "anio_analisis": null
     },
     {
       "ean": "8410055050011",
@@ -219,7 +237,9 @@
         "bicarbonatos": "ficha técnica de Danone, análisis CNTA-2023.",
         "sulfatos": "ficha técnica de Danone, análisis CNTA-2023.",
         "cloruros": "ficha técnica de Danone, análisis CNTA-2023."
-      }
+      },
+      "laboratorio": "CNTA",
+      "anio_analisis": 2023
     },
     {
       "ean": "8423415501009",
@@ -244,7 +264,9 @@
         "residuo_seco": "ficha del producto en una tienda online, que repite los valores de la etiqueta (análisis de 2021). No es una fuente oficial de la marca.",
         "sulfatos": "ficha del producto en una tienda online, que repite los valores de la etiqueta (análisis de 2021). No es una fuente oficial de la marca.",
         "cloruros": "ficha del producto en una tienda online, que repite los valores de la etiqueta (análisis de 2021). No es una fuente oficial de la marca."
-      }
+      },
+      "laboratorio": "Oliver Rodés",
+      "anio_analisis": 2021
     },
     {
       "ean": "8410728180120",
@@ -267,7 +289,9 @@
       "tipo": "mineral_natural",
       "fuentes": {
         "sulfatos": "ficha técnica de Danone, análisis CNTA-2023 (julio de 2024)."
-      }
+      },
+      "laboratorio": "CNTA",
+      "anio_analisis": 2023
     },
     {
       "ean": "8410728104102",
@@ -290,7 +314,9 @@
       "tipo": "mineral_natural",
       "fuentes": {
         "sulfatos": "ficha técnica de Danone, análisis CNTA-2023 (julio de 2024)."
-      }
+      },
+      "laboratorio": "CNTA",
+      "anio_analisis": 2023
     },
     {
       "ean": "8410728700106",
@@ -313,7 +339,9 @@
       "tipo": "mineral_natural",
       "fuentes": {
         "sulfatos": "ficha técnica de Danone, análisis CNTA-2023 (julio de 2024)."
-      }
+      },
+      "laboratorio": "CNTA",
+      "anio_analisis": 2023
     },
     {
       "ean": "8411547001061",
@@ -334,7 +362,9 @@
       "origen": "catálogo",
       "ejemplo": false,
       "tipo": "mineral_natural",
-      "fuentes": {}
+      "fuentes": {},
+      "laboratorio": "",
+      "anio_analisis": null
     },
     {
       "ean": "8411547001085",
@@ -355,7 +385,9 @@
       "origen": "catálogo",
       "ejemplo": false,
       "tipo": "mineral_natural",
-      "fuentes": {}
+      "fuentes": {},
+      "laboratorio": "",
+      "anio_analisis": null
     },
     {
       "ean": "7613287415691",
@@ -376,7 +408,9 @@
       "origen": "catálogo",
       "ejemplo": false,
       "tipo": "mineral_natural",
-      "fuentes": {}
+      "fuentes": {},
+      "laboratorio": "CNTA",
+      "anio_analisis": null
     },
     {
       "ean": "7613287429223",
@@ -397,7 +431,9 @@
       "origen": "catálogo",
       "ejemplo": false,
       "tipo": "mineral_natural",
-      "fuentes": {}
+      "fuentes": {},
+      "laboratorio": "CNTA",
+      "anio_analisis": null
     },
     {
       "ean": "7613287390073",
@@ -418,7 +454,9 @@
       "origen": "catálogo",
       "ejemplo": false,
       "tipo": "mineral_natural",
-      "fuentes": {}
+      "fuentes": {},
+      "laboratorio": "CNTA",
+      "anio_analisis": null
     },
     {
       "ean": "8445290842107",
@@ -439,7 +477,9 @@
       "origen": "catálogo",
       "ejemplo": false,
       "tipo": "mineral_natural",
-      "fuentes": {}
+      "fuentes": {},
+      "laboratorio": "CNTA",
+      "anio_analisis": null
     }
   ]
 }
