@@ -1,0 +1,13 @@
+Web de AguaScan para GitHub Pages
+
+1. Sube estos archivos a la raíz del repositorio público.
+2. En el repositorio: Settings > Pages > Source: "Deploy from a branch", rama main, carpeta / (root).
+3. El correo de contacto (ondder.app@gmail.com) ya está puesto.
+
+Direcciones resultantes (cambia USUARIO por tu usuario u organización de GitHub):
+- Web: https://USUARIO.github.io/aguascan/
+- Política de privacidad: https://USUARIO.github.io/aguascan/privacidad.html
+- Catálogo para la app: https://USUARIO.github.io/aguascan/catalogo.json
+
+Para añadir aguas: edita catalogo.json y sube el número "version" (por ejemplo, 2026122701 -> 2026123001).
+La app solo descarga el catálogo si la versión es mayor que la que ya tiene.
